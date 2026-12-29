@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة charset_normalizer للغة APL
 
 كشف ترميز النصوص. كلمات عربية للغة APL تلف حزمة Python الحقيقية `charset_normalizer`.
